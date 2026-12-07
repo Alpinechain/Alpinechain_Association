@@ -1,10 +1,16 @@
 # AlpineChain — Maintenant
 
-Date de dernière mise à jour : **2026-11-23 — revue d’exploitation W48**
-Horizon : bilan B-Only du 24 novembre et préparation de la maintenance post-événement
+Date de dernière mise à jour : **2026-12-07 — point comptable et sauvegardes**
+Horizon : clôture de B-Only 2026 et suivi des sauvegardes
 Validateur opérationnel : Cyrille
 
-## Exploitation — revue W48 du 23 novembre
+## Point du 7 décembre
+
+- **Comptabilité.** Les rapprochements mensuels d’octobre et novembre sont clôturés dans GitHub. Le solde Stripe de fin novembre concorde avec le relevé et la correction Swiss Bitcoin Pay figure dans Paheko. La restitution du second virement Novotel reste en attente. [Suivi financier B-Only #26](https://github.com/Alpinechain/Alpinechain_Association/issues/26)
+- **Continuité.** Contrôle Restic réussi sur les métadonnées et 5 % des packs. La restauration isolée de Paheko a été validée par un contrôle d’intégrité et une lecture authentifiée du journal.
+- **Pretix externe.** Vérification de la sauvegarde source mise en attente. La preuve de sauvegarde et de restauration de l’instance externe reste un prérequis à la bascule.
+
+## Historique — revue d’exploitation W48 du 23 novembre
 
 - **Services.** À 20 h 37 (Paris), les dix points d’entrée publics répondaient HTTP 200. Le [dernier run du moniteur](https://github.com/Alpinechain/Alpinechain_Association/actions/runs/45181086404) a réussi. Aucun incident de services publics ouvert dans le dépôt Association.
 - **Sauvegarde.** Sauvegarde terminée à 03 h 26 (Paris), snapshot relu sur le dépôt Restic distant. Le dernier contrôle des métadonnées et de 5 % des packs a réussi le 22 novembre. Dernière restauration isolée documentée le 16 novembre pour le bar. La preuve de restauration de Pretix externe reste attendue. [Serveur #153](https://github.com/Alpinechain/Serveur/issues/153)
