@@ -1,6 +1,6 @@
 # Tableau de pilotage B-Only 2026
 
-Date de dernière réconciliation documentaire : 2026-11-16
+Dernière mise à jour du suivi financier : 2026-12-07
 Événement : 7 au 9 novembre 2026  
 Lieu : Novotel Annecy Centre
 
@@ -15,11 +15,14 @@ registres [`INTERVENANTS.md`](INTERVENANTS.md) et
 [`ORGANISATIONS.md`](ORGANISATIONS.md). Les actions restent dans les Issues et
 le champ `Statut opérationnel` du Project continue de faire foi.
 
-## Suivi de la clôture au 16 novembre 2026
+## Suivi financier au 7 décembre 2026
+
+Le bilan financier est établi et l’[issue de consolidation #26](https://github.com/Alpinechain/Alpinechain_Association/issues/26) est clôturée. Le contrôle dans Paheko a confirmé la concordance du solde Stripe et la correction Swiss Bitcoin Pay. La restitution du second virement Novotel reste en attente.
+
+## Autres chantiers — repères du 16 novembre 2026
 
 | Issue ouverte | Suite attendue |
 |---|---|
-| [#26](https://github.com/Alpinechain/Alpinechain_Association/issues/26) Finances | Décompte définitif Novotel avec les consommations du bar, rapprochement Pretix et Swiss Bitcoin Pay, contrôle de la saisie du bar et bilan dans Paheko et Dolibarr. |
 | [#198](https://github.com/Alpinechain/Alpinechain_Association/issues/198) Billet groupé BWS | Confirmer la transmission du billet vendu et le reversement BWS. |
 | [#27](https://github.com/Alpinechain/Alpinechain_Association/issues/27) Retours et risques | Questionnaire envoyé le 16 novembre. Synthétiser les réponses et consigner les incidents ou difficultés de l’édition. |
 | [#12](https://github.com/Alpinechain/Alpinechain_Association/issues/12) Audiovisuel | Inventorier les rushs, confirmer leur sauvegarde et les droits de diffusion, puis attribuer le montage et les replays. |
