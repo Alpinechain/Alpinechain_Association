@@ -6,7 +6,9 @@ Validateur opérationnel : Cyrille
 
 ## Point du 13 décembre
 
-La billetterie a été transférée vers ticket.alpinechain.xyz. Le rapprochement des données et la restauration après migration restent à vérifier. L’intégration de Sattle sera étudiée séparément.
+La billetterie a été transférée vers [ticket.alpinechain.xyz](https://ticket.alpinechain.xyz/). Les contrôles avant et après conversion concordent sur 8 événements, 419 commandes, 528 enregistrements de paiement et 8 factures. La restauration isolée de l’export source a réussi. Le test d’une sauvegarde de la nouvelle cible, les accès et les redirections restent suivis dans [Serveur #215](https://github.com/Alpinechain/Serveur/issues/215). L’intégration de Sattle sera étudiée séparément.
+
+L’accueil 2027 et les archives 2026 ont été publiés dans deux projets Framer distincts. La migration vers la nouvelle interface reste en cours dans [#267](https://github.com/Alpinechain/Alpinechain_Association/issues/267).
 
 [Suivi de la revue d’exploitation #264](https://github.com/Alpinechain/Alpinechain_Association/issues/264)
 
