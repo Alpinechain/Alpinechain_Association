@@ -1,10 +1,16 @@
 # AlpineChain — Maintenant
 
-Date de dernière mise à jour : **2026-12-07 — point comptable et sauvegardes**
+Date de dernière mise à jour : **2026-12-13 — billetterie**
 Horizon : clôture de B-Only 2026 et suivi des sauvegardes
 Validateur opérationnel : Cyrille
 
-## Point du 7 décembre
+## Point du 13 décembre
+
+La billetterie a été transférée vers ticket.alpinechain.xyz. Le rapprochement des données et la restauration après migration restent à vérifier. L’intégration de Sattle sera étudiée séparément.
+
+[Suivi de la revue d’exploitation #264](https://github.com/Alpinechain/Alpinechain_Association/issues/264)
+
+## Historique — point du 7 décembre
 
 - **Comptabilité.** Les rapprochements mensuels d’octobre et novembre sont clôturés dans GitHub. Le solde Stripe de fin novembre concorde avec le relevé et la correction Swiss Bitcoin Pay figure dans Paheko. La restitution du second virement Novotel reste en attente. [Suivi financier B-Only #26](https://github.com/Alpinechain/Alpinechain_Association/issues/26)
 - **Continuité.** Contrôle Restic réussi sur les métadonnées et 5 % des packs. La restauration isolée de Paheko a été validée par un contrôle d’intégrité et une lecture authentifiée du journal.
