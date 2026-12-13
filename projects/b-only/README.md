@@ -42,7 +42,8 @@ restent dans la messagerie ou dans Nextcloud selon leur nature.
 | Sponsors et partenaires | [#3](https://github.com/Alpinechain/Alpinechain_Association/issues/3) |
 | Programme et intervenants | [#11](https://github.com/Alpinechain/Alpinechain_Association/issues/11) |
 | Communication et contenus | [#24](https://github.com/Alpinechain/Alpinechain_Association/issues/24) |
-| Site public B-Only | [#33](https://github.com/Alpinechain/Alpinechain_Association/issues/33) |
+| Migration de b-only.org | [#267](https://github.com/Alpinechain/Alpinechain_Association/issues/267) · [Dossier de pilotage](site/README.md) |
+| Site public 2026 (historique) | [#33](https://github.com/Alpinechain/Alpinechain_Association/issues/33) |
 | Production audiovisuelle et PeerTube | [#12](https://github.com/Alpinechain/Alpinechain_Association/issues/12) |
 | Accueil, stands, bar et logistique | [#25](https://github.com/Alpinechain/Alpinechain_Association/issues/25) |
 | Budget, contrats et trésorerie | [#26](https://github.com/Alpinechain/Alpinechain_Association/issues/26) |
@@ -58,7 +59,8 @@ Les dossiers sponsor spécifiques restent suivis dans [#4](https://github.com/Al
 | Vue portefeuille | GitHub Project et `BOARD.md` |
 | Portraits, visuels, contrats, médias sources et exports lourds | Nextcloud |
 | Billetterie et participants | Pretix |
-| Site public et contenus web | Framer |
+| Site en production | Framer jusqu’à la bascule autorisée |
+| Nouveau site et contenus de diffusion | [B-Only-Website](https://github.com/Alpinechain/B-Only-Website) · Astro et Sveltia CMS |
 | Domaine et DNS de `b-only.org` | OVH |
 | Sponsors, contacts, devis et factures | Dolibarr |
 | Comptabilité associative | Paheko |
@@ -68,10 +70,11 @@ Les dossiers sponsor spécifiques restent suivis dans [#4](https://github.com/Al
 ## Site public B-Only
 
 - URL publique : https://b-only.org/
-- Outil de création et de maintenance : **Framer**.
+- **Décision du 13 décembre 2026** — remplacer Framer par Astro en génération statique et Sveltia CMS. Framer reste en service pendant la migration.
+- [Revue du prototype et mission 02](site/README.md) · [PR web #1](https://github.com/Alpinechain/B-Only-Website/pull/1).
 - Responsable opérationnel des contenus et mises à jour : **Wil**, membre du bureau AlpineChain.
 - Domaine `b-only.org` : enregistré et administré chez **OVH** par **Copinmalin**.
-- Issue de suivi : [#33](https://github.com/Alpinechain/Alpinechain_Association/issues/33).
+- [#267](https://github.com/Alpinechain/Alpinechain_Association/issues/267) pilote la migration. [#45](https://github.com/Alpinechain/Alpinechain_Association/issues/45) reste dédiée aux accès et au transfert du domaine.
 
 ### Règles de gouvernance
 

@@ -19,6 +19,13 @@ le champ `Statut opérationnel` du Project continue de faire foi.
 
 Le bilan financier est établi et l’[issue de consolidation #26](https://github.com/Alpinechain/Alpinechain_Association/issues/26) est clôturée. Le contrôle dans Paheko a confirmé la concordance du solde Stripe et la correction Swiss Bitcoin Pay. La restitution du second virement Novotel reste en attente.
 
+## Site B-Only · 13 décembre 2026
+
+| Suivi | Prochaine décision |
+|---|---|
+| [#267 · Migration](https://github.com/Alpinechain/Alpinechain_Association/issues/267) | [Prototype Astro et Sveltia](https://github.com/Alpinechain/B-Only-Website/pull/1) en revue. Cyrille évalue le parcours et consulte Wil pour le graphisme. Consigner le verdict dans #267 avant de passer à la [mission 02](site/README.md). |
+| [#45 · Accès et domaine](https://github.com/Alpinechain/Alpinechain_Association/issues/45) | Sécuriser les accès Framer et suivre séparément le transfert vers Infomaniak. Le transfert ne vaut pas autorisation de bascule. |
+
 ## Autres chantiers — repères du 16 novembre 2026
 
 | Issue ouverte | Suite attendue |
@@ -27,7 +34,6 @@ Le bilan financier est établi et l’[issue de consolidation #26](https://githu
 | [#27](https://github.com/Alpinechain/Alpinechain_Association/issues/27) Retours et risques | Questionnaire envoyé le 16 novembre. Synthétiser les réponses et consigner les incidents ou difficultés de l’édition. |
 | [#12](https://github.com/Alpinechain/Alpinechain_Association/issues/12) Audiovisuel | Inventorier les rushs, confirmer leur sauvegarde et les droits de diffusion, puis attribuer le montage et les replays. |
 | [#153](https://github.com/Alpinechain/Alpinechain_Association/issues/153) Bilan de l’édition | Consigner le déroulement et les écarts des 7 au 9 novembre, renseigner les bilans des 10 et 12 novembre et confirmer la revue du 24 ainsi que les responsables des suites. |
-| [#45](https://github.com/Alpinechain/Alpinechain_Association/issues/45) Framer et domaine | Sécuriser les accès Framer et poursuivre le transfert de b-only.org vers Infomaniak. |
 
 La logistique et les paiements Bitcoin du bar ([#25](https://github.com/Alpinechain/Alpinechain_Association/issues/25)), la communication ([#24](https://github.com/Alpinechain/Alpinechain_Association/issues/24)), Bitstack ([#4](https://github.com/Alpinechain/Alpinechain_Association/issues/4)), Neowalt ([#147](https://github.com/Alpinechain/Alpinechain_Association/issues/147)) et la commande Mill3sim3 ([#217](https://github.com/Alpinechain/Alpinechain_Association/issues/217)) sont soldés. Les codes sponsors sont échus ([#186](https://github.com/Alpinechain/Alpinechain_Association/issues/186)). Le programme de codes relais n’a pas été lancé faute de réponse des personnes sollicitées ([#61](https://github.com/Alpinechain/Alpinechain_Association/issues/61)).
 
