@@ -24,7 +24,7 @@ Source de vérité : GitHub Project et Issues
 - [ ] Vérifier les conteneurs arrêtés ou dégradés.
 - [ ] Vérifier les timers systemd : stack, sauvegarde et mise à jour mensuelle.
 - [ ] Examiner les mises à jour ou vulnérabilités nécessitant une fenêtre de maintenance.
-- [ ] Confirmer que Pretix reste gelé tant que l’add-on SBP n’est pas validé.
+- [ ] Comparer les moyens de paiement actifs dans Pretix aux décisions validées pour chaque événement. Documenter les écarts dans le suivi privé de la billetterie.
 
 ## 4. Control Center
 
@@ -43,7 +43,7 @@ Source de vérité : GitHub Project et Issues
 ## 6. Accès et sécurité
 
 - [ ] Vérifier les accès à révoquer ou déléguer.
-- [ ] Vérifier les tokens ou certificats arrivant à expiration.
+- [ ] Vérifier les échéances des certificats et des jetons. Distinguer les dates vérifiées de celles qui restent inconnues.
 - [ ] Vérifier qu’aucun secret ou fichier sensible n’a été ajouté à GitHub.
 - [ ] Vérifier les changements DNS, administrateurs ou droits critiques.
 

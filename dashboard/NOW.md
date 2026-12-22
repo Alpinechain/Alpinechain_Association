@@ -1,10 +1,25 @@
 # AlpineChain — Maintenant
 
-Date de dernière mise à jour : **2026-12-13 — billetterie**
-Horizon : clôture de B-Only 2026 et suivi des sauvegardes
-Validateur opérationnel : Cyrille
+Mise à jour du **22 décembre 2026** · [Revue W52](https://github.com/Alpinechain/Alpinechain_Association/issues/273)
 
-## Point du 13 décembre
+Cyrille valide le bilan de la semaine.
+
+## D’ici au 12 janvier 2027
+
+Aucun début d’événement dans la billetterie ni jalon GitHub ouvert aux horizons du 5 et du 12 janvier. Le parcours d’adhésion reste accessible. Confirmer les dates encore hors calendrier avant toute annonce.
+
+| Sujet | Prochaine vérification | Suivi |
+|---|---|---|
+| Billetterie | La restauration et les lectures via le connecteur ont réussi. Vérifier les anciens liens, les accès restants, les notifications de paiement, la réception des courriels et la connexion administrateur avant le prochain événement. | [Recette privée](https://github.com/Alpinechain/Serveur/issues/215) |
+| B-Only 2026 | Localiser les rushs et leur seconde copie. Attribuer les risques et les solutions de repli. | [Captation](https://github.com/Alpinechain/Alpinechain_Association/issues/12) · [Continuité](https://github.com/Alpinechain/Alpinechain_Association/issues/27) |
+| B-Only 2027 | Le [site](https://b-only.org/) est en service. Compléter le retour d’expérience et arbitrer le lieu et la date. | [Site](https://github.com/Alpinechain/Alpinechain_Association/issues/267) · [Préparation 2027](https://github.com/Alpinechain/Alpinechain_Association/issues/258) |
+| Association | Relever la prochaine échéance d’assurance et préciser la répartition des travaux de l’AG. | [Assurance](https://github.com/Alpinechain/Alpinechain_Association/issues/132) · [AG 2027](https://github.com/Alpinechain/Alpinechain_Association/issues/259) |
+
+## Exploitation du 22 décembre
+
+Les 14 points d’entrée vérifiés répondent en HTTPS. Aucun incident public ouvert. La [billetterie](https://ticket.alpinechain.xyz/) et les deux boutiques ont été mises à jour. La vérification des anciens liens de billetterie reste ouverte. Les preuves techniques sont consignées dans le [suivi privé de décembre](https://github.com/Alpinechain/Serveur/issues/209).
+
+## Historique — point du 13 décembre
 
 La billetterie a été transférée vers [ticket.alpinechain.xyz](https://ticket.alpinechain.xyz/). Les contrôles avant et après conversion concordent sur 8 événements, 419 commandes, 528 enregistrements de paiement et 8 factures. La restauration isolée de l’export source a réussi. Le test d’une sauvegarde de la nouvelle cible, les accès et les redirections restent suivis dans [Serveur #215](https://github.com/Alpinechain/Serveur/issues/215). L’intégration de Sattle sera étudiée séparément.
 
