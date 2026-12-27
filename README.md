@@ -12,6 +12,7 @@ Les vérifications en cours et les priorités de l’association sont centralis�
 
 | Besoin | Emplacement |
 |---|---|
+| Utiliser son IA avec AlpineChain | [Guide pour les membres et leurs assistants](UTILISER-SON-IA.md) |
 | Voir les priorités actuelles | [`dashboard/NOW.md`](dashboard/NOW.md) |
 | Ouvrir le cockpit opérationnel | [AlpineChain Control Center](https://github.com/users/Alpinechain/projects/1) |
 | Ouvrir la vue B-Only 2026 | [B-Only 2026](https://github.com/users/Alpinechain/projects/1/views/2) |
